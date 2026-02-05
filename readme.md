@@ -6,6 +6,8 @@ The main objective of this project is to closely match the visual structure, lay
 
 Original Website: https://cursor.com/
 
+live demo : https://cursor-website-eta.vercel.app/#
+
 ---
 
 ## 📸 Screenshots
